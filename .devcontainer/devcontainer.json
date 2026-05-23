@@ -1,0 +1,13 @@
+{
+  "name": "node-desafio-neo-credito",
+  "dockerComposeFile": [
+    "../docker-compose.yml"
+  ],
+  "service": "node-desafio-neo-credito",
+  "workspaceFolder": "/usr/src/app",
+  "forwardPorts": [3000],
+  "extensions": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode"
+  ]
+}
