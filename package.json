@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "vitest run",
-    "test:watch": "vitest",
+    "test": "npm run tsc -- --noEmit && jest",
+    "tsc": "tsc",
     "lint": "eslint src --ext .ts",
     "lint:fix": "eslint src --ext .ts --fix"
   },
@@ -14,12 +14,20 @@
   "license": "ISC",
   "devDependencies": {
     "@rocketseat/eslint-config": "^1.2.0",
+    "@swc/cli": "^0.1.55",
+    "@swc/core": "^1.2.148",
+    "@swc/jest": "^0.2.20",
+    "@types/jest": "^27.4.1",
+    "@types/lodash": "^4.17.24",
     "@types/node": "^18.15.11",
     "@types/uuid": "^10.0.0",
     "eslint": "^8.39.0",
+    "jest": "^27.5.1",
+    "ts-node": "^10.6.0",
     "typescript": "^5.0.4"
   },
   "dependencies": {
+    "lodash": "^4.17.21",
     "uuid": "^9.0.0"
   }
 }
