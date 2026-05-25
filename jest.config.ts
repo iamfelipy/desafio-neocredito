@@ -4,6 +4,10 @@
  */
 
 export default {
+  moduleNameMapper: {
+    "^@/(.*)$": "<rootDir>/src/$1",
+  },
+  testPathIgnorePatterns: ["/node_modules/", "/__tests__/helpers/"],
   transform: {
     "^.+\.(t|j)sx?$": ["@swc/jest"],
   },
