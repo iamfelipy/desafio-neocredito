@@ -43,11 +43,14 @@
 
 - pré-requisitos
   - docker
-  - extensão devcontainer vscode
 
 - comandos
-  - após instalar a extensão, pressione Ctrl + Shift + P, digite "Reopen in Container" e selecione a opção sugerida para abrir o projeto no ambiente de desenvolvimento.
-  - executar npm run test
+  - inicia o ambiente
+    - docker compose up -d
+  - acessar o container
+    - docker compose exec node-desafio-neo-credito /bin/sh
+  - executar 
+    - npm run test
 
 ### sobre o teste
 - acessar docs/teste-documentation.pdf
