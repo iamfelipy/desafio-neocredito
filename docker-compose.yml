@@ -6,4 +6,4 @@ services:
     working_dir: /usr/src/app
     ports:
       - "3000:3000"
-    command: tail -f /dev/null
+    command: /bin/sh -c "npm install && tail -f /dev/null"
